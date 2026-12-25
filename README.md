@@ -25,3 +25,7 @@ W ↑ A ← S → D ↓
 • Recharge at bars
 
 • Find sacred riffs on the road
+
+---
+
+Tested with Desktop Chrome Version 159.0.8154.113
